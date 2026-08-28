@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% assign page_title = page.title | default: site.title %}
+    {% assign page_description = page.description | default: site.description %}
+    {% assign page_url = site.url | append: site.baseurl | append: page.url %}
+    <title>{{ page_title | escape }}</title>
+    <meta name="description" content="{{ page_description | escape }}">
+    <meta name="theme-color" content="#0b1017">
+    <link rel="icon" href="{{ '/assets/images/favicon.ico' | relative_url }}" type="image/x-icon" sizes="256x256">
+    <link rel="canonical" href="{{ page_url }}">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Bitfinding">
+    <meta property="og:title" content="{{ page_title | escape }}">
+    <meta property="og:description" content="{{ page_description | escape }}">
+    <meta property="og:url" content="{{ page_url }}">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ page_title | escape }}">
+    <meta name="twitter:description" content="{{ page_description | escape }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="logo-link" href="https://bitfinding.com/" aria-label="Bitfinding home">
+        <img src="{{ '/assets/images/bitfinding-logo.svg' | relative_url }}" alt="Bitfinding logo">
+      </a>
+
+      <div class="desktop-links">
+        <a href="https://bitfinding.com/">Home</a>
+        <a href="https://bitfinding.com/blog">Blog</a>
+        <a href="https://bitfinding.com/#contact">Contact us</a>
+      </div>
+
+      <details class="mobile-menu">
+        <summary aria-label="Open navigation">
+          <img src="{{ '/assets/images/menu.svg' | relative_url }}" alt="">
+        </summary>
+        <div class="mobile-links">
+          <a href="https://bitfinding.com/">Home</a>
+          <a href="https://bitfinding.com/blog">Blog</a>
+          <a href="https://bitfinding.com/#contact">Contact us</a>
+        </div>
+      </details>
+    </nav>
+
+    <main class="article" id="content">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <span>Bitfinding &copy; 2026.</span>
+      <span class="footer-links">
+        <a href="https://x.com/bitfinding">X</a>
+        <a href="https://github.com/BitFinding">GitHub</a>
+      </span>
+    </footer>
+  </body>
+</html>

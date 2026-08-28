@@ -1,0 +1,10 @@
+title: Bitfinding Publications
+description: Ledger Ethereum Clear-Signing Bypass via Array-Count Truncation
+url: https://bitfinding.github.io
+baseurl: /publications
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+exclude:
+  - README.md
